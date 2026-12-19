@@ -148,10 +148,18 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		mySkillLevel: 8,
 	},
 	{
-		// main architecture; architecture main;
+		// main architecture; architecture main; main arch; arch main;
 		mainName: "architecture and scalable",
 		count: 0,
 		subNames: [
+			"Performance Engineering",
+			"Resilient Application Design",
+			"Software Design Patterns",
+			"Mission-critical applications",
+			"High-availability systems",
+			"Scalability optimisation",
+			"Backend architecture",
+			"Service-oriented architecture",
 			"Software engineering best practices",
 			"Software product development",
 			"Commercial software development",
@@ -491,6 +499,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 			"Full-stack architecture",
 			"Full stack development",
 			"End-to-end feature development",
+			"Full stack application development",
 		],
 		meta: "skip this skill",
 		mySkillLevel: 5,
@@ -500,6 +509,8 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		mainName: "cloud platforms",
 		count: 0,
 		subNames: [
+			"Cloud-Native Application Development",
+			"Cloud-native applications",
 			"Cloud service integration",
 			"Cloud-based services",
 			"cloud platforms",
@@ -584,7 +595,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "git",
 		count: 0,
-		subNames: ["git", "Git workflows", "Source code management (GIT)", "Source code management"],
+		subNames: ["git", "Git workflows", "Source code management (GIT)", "Source code management", "Git Branching Strategies"],
 		mySkillLevel: 8,
 	},
 	{
@@ -671,7 +682,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "docker",
 		count: 0,
-		subNames: ["docker", "Docker-based development environments"],
+		subNames: ["docker", "Docker-based development environments", "Container orchestration"],
 		mySkillLevel: 5,
 	},
 	{
@@ -759,6 +770,16 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		mainName: "AI-assisted development tools",
 		count: 0,
 		subNames: [
+			"Microsoft Copilot",
+			"Generative AI",
+			"AI Agents",
+			"Prompt Engineering",
+			"AI-Assisted Software Development",
+			"AI-Assisted Code Generation",
+			"AI-Assisted Testing",
+			"AI-Assisted Documentation",
+			"AI-Assisted Debugging",
+			"AI-driven applications",
 			"AI coding assistants",
 			"AI agents",
 			"AI-assisted code generation",
@@ -808,7 +829,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "vue",
 		count: 0,
-		subNames: ["vue", "vue.js", "vuejs", "vue js", "Vue 3", "Vuex", "Vue Router"],
+		subNames: ["vue", "vue.js", "vuejs", "vue js", "Vue 3", "Vuex", "Vue Router", "Vue.js 3"],
 		meta: "skip this one",
 		mySkillLevel: 0,
 	},
@@ -828,10 +849,11 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	},
 	// database main
 	{
-		// main backend; main back end;
+		// main database; db main;
 		mainName: "databases",
 		count: 0,
 		subNames: [
+			"Database technologies",
 			"Industrial data integration",
 			"IoT data integration",
 			"database management",
@@ -848,10 +870,12 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		mySkillLevel: 0,
 	},
 	{
-		// main backend; main back end;
+		// main backend; main back end; backend main;
 		mainName: "backend development",
 		count: 0,
 		subNames: [
+			"Enterprise Integration Patterns",
+			"Server-side development",
 			"backend technologies",
 			"Backend development",
 			"Typed backend languages",
@@ -860,6 +884,11 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 			"Backend familiarity",
 			"API architecture",
 			"Backend services",
+			"Third-party API integrations",
+			"Third-party service integrations",
+			"Backend tools development",
+			"Multi-service backend systems",
+			"Backend performance optimisation",
 		],
 		mySkillLevel: 5,
 	},
@@ -987,11 +1016,12 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		],
 		mySkillLevel: 9,
 	},
-	// production main
+	// production main; prod main; main prod;
 	{
 		mainName: "Production",
 		count: 0,
 		subNames: [
+			"Production maintenance",
 			"Production engineering",
 			"Production deployments",
 			"Production systems",
@@ -1006,11 +1036,11 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		],
 		mySkillLevel: 9,
 	},
-	// deployment main
+	// deployment main; dep main; main deployment;
 	{
 		mainName: "deployment",
 		count: 0,
-		subNames: ["Application deployment", "Code deployment", "Multi-channel deployment", "UI code deployment"],
+		subNames: ["Automated deployment", "Application deployment", "Code deployment", "Multi-channel deployment", "UI code deployment"],
 		mySkillLevel: 9,
 	},
 	{
@@ -1018,6 +1048,9 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		mainName: "Security",
 		count: 0,
 		subNames: [
+			"AI Security solutions",
+			"AI security",
+			"Cybersecurity",
 			"Secure software development",
 			"Software security",
 			"Security compliance",
@@ -1282,7 +1315,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "caching strategies",
 		count: 0,
-		subNames: ["caching strategies", "Client caching"],
+		subNames: ["caching strategies", "Client caching", "Caching"],
 	},
 	{ mainName: "virtualization", count: 0, subNames: ["virtualization"] },
 	{
@@ -1597,7 +1630,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "api development",
 		count: 0,
-		subNames: ["api development", "API design", "API development understanding", "Context API", "Secure API development"],
+		subNames: ["API debugging", "api development", "API design", "API development understanding", "Context API", "Secure API development"],
 	},
 	{
 		mainName: "backend api layer experience",
@@ -1607,7 +1640,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "sql",
 		count: 0,
-		subNames: ["sql", "SQL querying tools", "SQL Server Spatial", "SQL Server"],
+		subNames: ["sql", "SQL querying tools", "SQL Server Spatial", "SQL Server", "Relational Database Design", "SQL Performance Tuning"],
 	},
 	{
 		mainName: "data-driven query languages",
@@ -1739,7 +1772,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{ mainName: "MongoDb", count: 0, subNames: ["MongoDb"] },
 	{ mainName: "DynamoDb", count: 0, subNames: ["DynamoDb"] },
 
-	{ mainName: "GCP", count: 0, subNames: ["GCP", "Google Cloud Platform (GCP)"] },
+	{ mainName: "GCP", count: 0, subNames: ["GCP", "Google Cloud Platform (GCP)", "Google Cloud Platform"] },
 	{ mainName: "Azure", count: 0, subNames: ["Azure", "Microsoft Azure"] },
 	{ mainName: "Containerization", count: 0, subNames: ["Containerization"] },
 	{
@@ -1935,10 +1968,11 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	},
 	{ mainName: "visx", count: 0, subNames: ["visx"] },
 	{ mainName: "Sprint Boot", count: 0, subNames: ["Sprint Boot"] },
+	// spring main; main spring;
 	{
 		mainName: "Spring",
 		count: 0,
-		subNames: ["Spring Batch", "Spring Boot", "Spring", "Spring Framework"],
+		subNames: ["Spring Batch", "Spring Boot", "Spring", "Spring Framework", "Spring MVC", "Spring Security"],
 	},
 	{
 		mainName: "Hibernate",
@@ -2110,6 +2144,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		mainName: "Large Language Models",
 		count: 0,
 		subNames: [
+			"AI/ML Integration",
 			"Retrieval-Augmented Generation (RAG)",
 			"Retrieval systems",
 			"LLM-powered applications",
@@ -2230,9 +2265,9 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		],
 	},
 	{
-		mainName: "ASP.NET MVC",
+		mainName: "ASP.NET",
 		count: 0,
-		subNames: ["ASP.NET MVC", "ASP.NET Webpages"],
+		subNames: ["ASP.NET MVC", "ASP.NET Webpages", "ASP.NET"],
 	},
 	{
 		mainName: "learning management system",
@@ -3027,7 +3062,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "Customer-focused software development",
 		count: 0,
-		subNames: ["Customer-focused software development", "Customer feedback integration"],
+		subNames: ["Customer-focused software development", "Customer feedback integration", "Consumer-facing applications"],
 		meta: "",
 	},
 	{
@@ -3118,6 +3153,96 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		mainName: "MedTech software",
 		count: 0,
 		subNames: ["MedTech software", "Pharmaceutical software"],
+		meta: "",
+	},
+	{
+		mainName: "Dealer management platforms",
+		count: 0,
+		subNames: ["Dealer management platforms", "Automotive marketplace technology"],
+		meta: "",
+	},
+	{
+		mainName: "Pydantic",
+		count: 0,
+		subNames: ["Pydantic"],
+		meta: "",
+	},
+	{
+		mainName: "Uvicorn",
+		count: 0,
+		subNames: ["Uvicorn"],
+		meta: "",
+	},
+	{
+		mainName: "ArgoCD",
+		count: 0,
+		subNames: ["ArgoCD", "ArgoCD pipelines"],
+		meta: "",
+	},
+	{
+		mainName: "JDBC",
+		count: 0,
+		subNames: ["JDBC", "Java Database Connectivity"],
+		meta: "",
+	},
+	{
+		mainName: "PL/SQL",
+		count: 0,
+		subNames: ["PL/SQL"],
+		meta: "",
+	},
+	{
+		mainName: "Splunk",
+		count: 0,
+		subNames: ["Splunk"],
+		meta: "",
+	},
+	{
+		mainName: "ELK Stack",
+		count: 0,
+		subNames: ["ELK Stack", "Elasticsearch", "Logstash", "Kibana"],
+		meta: "",
+	},
+	{
+		mainName: "SRE Practices",
+		count: 0,
+		subNames: ["SRE Practices"],
+		meta: "",
+	},
+	{
+		mainName: "",
+		count: 0,
+		subNames: [""],
+		meta: "",
+	},
+	{
+		mainName: "",
+		count: 0,
+		subNames: [""],
+		meta: "",
+	},
+	{
+		mainName: "",
+		count: 0,
+		subNames: [""],
+		meta: "",
+	},
+	{
+		mainName: "",
+		count: 0,
+		subNames: [""],
+		meta: "",
+	},
+	{
+		mainName: "",
+		count: 0,
+		subNames: [""],
+		meta: "",
+	},
+	{
+		mainName: "",
+		count: 0,
+		subNames: [""],
 		meta: "",
 	},
 	{
