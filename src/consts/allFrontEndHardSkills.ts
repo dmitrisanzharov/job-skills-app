@@ -1,3 +1,5 @@
+// Last worked on this: 19-Dec-2026
+
 import { HardAndSoftSkillsArray } from "../helpers/mainDbIteration";
 
 export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
@@ -147,9 +149,15 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	},
 	{
 		// main architecture; architecture main;
-		mainName: "architecture",
+		mainName: "architecture and scalable",
 		count: 0,
 		subNames: [
+			"Software engineering best practices",
+			"Software product development",
+			"Commercial software development",
+			"Integration architecture",
+			"Scalable applications",
+			"Scalable architectures",
 			"Modular application architecture",
 			"architecture",
 			"Architecture reviews",
@@ -266,6 +274,8 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		mainName: "ui/ux",
 		count: 0,
 		subNames: [
+			"UI/UX design implementation",
+			"UI implementation",
 			"Customer experience optimisation",
 			"UI/UX design principles",
 			"Data-driven UI development",
@@ -334,14 +344,6 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		count: 0,
 		subNames: ["html", "html5", "Semantic HTML", "HTML (TSX)"],
 		mySkillLevel: 8,
-	},
-
-	// deployment main
-	{
-		mainName: "deployment",
-		count: 0,
-		subNames: ["Code deployment"],
-		mySkillLevel: 6,
 	},
 
 	// ci/cd main
@@ -551,6 +553,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		mainName: "accessibility",
 		count: 0,
 		subNames: [
+			"Accessible web development",
 			"Accessibility standards (WCAG 2.1)",
 			"Accessible site-wide form development",
 			"EU Web Accessibility Directive compliance",
@@ -756,6 +759,17 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		mainName: "AI-assisted development tools",
 		count: 0,
 		subNames: [
+			"AI coding assistants",
+			"AI agents",
+			"AI-assisted code generation",
+			"AI-assisted refactoring",
+			"AI-assisted documentation",
+			"AI-assisted testing",
+			"AI-generated code validation",
+			"AI agents",
+			"Agentic workflows",
+			"AI agent development",
+			"AI engineering agents",
 			"AI-assisted development tools",
 			"AI-assisted development",
 			"AI coding tools",
@@ -787,6 +801,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 			"AI-assisted test generation",
 			"AI-assisted debugging",
 			"AI-assisted code exploration",
+			"Agentic AI",
 		],
 		mySkillLevel: 8,
 	},
@@ -817,6 +832,8 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		mainName: "databases",
 		count: 0,
 		subNames: [
+			"Industrial data integration",
+			"IoT data integration",
 			"database management",
 			"Database performance optimization",
 			"Database optimization",
@@ -948,6 +965,9 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 			"Software quality assurance",
 			"Software testing",
 			"QA automation",
+			"ISO 9001",
+			"ISO 13485",
+			"IEC 62304",
 		],
 		mySkillLevel: 7,
 	},
@@ -972,6 +992,8 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		mainName: "Production",
 		count: 0,
 		subNames: [
+			"Production engineering",
+			"Production deployments",
 			"Production systems",
 			"Production Application Development",
 			"Production ownership",
@@ -984,11 +1006,19 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		],
 		mySkillLevel: 9,
 	},
+	// deployment main
 	{
-		// main security
+		mainName: "deployment",
+		count: 0,
+		subNames: ["Application deployment", "Code deployment", "Multi-channel deployment", "UI code deployment"],
+		mySkillLevel: 9,
+	},
+	{
+		// main security; security main;
 		mainName: "Security",
 		count: 0,
 		subNames: [
+			"Secure software development",
 			"Software security",
 			"Security compliance",
 			"Incident response and cybersecurity best practices",
@@ -1127,6 +1157,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 			"B2B SaaS frontend development",
 			"SaaS product frontend development",
 			"Enterprise SaaS development",
+			"SaaS platforms",
 		],
 	},
 	{
@@ -1364,7 +1395,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "code maintainability",
 		count: 0,
-		subNames: ["code maintainability", "Maintainable code", "code maintenance"],
+		subNames: ["code maintainability", "Maintainable code", "code maintenance", "Software maintenance"],
 	},
 	{
 		mainName: "css-in-js",
@@ -1426,6 +1457,8 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 			"sdlc",
 			"Web development lifecycle",
 			"Full software development lifecycle",
+			"Software Development Lifecycle (SDLC)",
+			"Software lifecycle management",
 		],
 	},
 	{ mainName: "c++", count: 0, subNames: ["c++"] },
@@ -1792,11 +1825,6 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		subNames: ["Android development", "Android native modules"],
 	},
 	{
-		mainName: "Multi-channel deployment",
-		count: 0,
-		subNames: ["Multi-channel deployment"],
-	},
-	{
 		mainName: "MFA implementation",
 		count: 0,
 		subNames: ["MFA implementation"],
@@ -1810,11 +1838,6 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{ mainName: "Local storage", count: 0, subNames: ["Local storage"] },
 	{ mainName: "Deep linking", count: 0, subNames: ["Deep linking"] },
 	{ mainName: "Notifications", count: 0, subNames: ["Notifications"] },
-	{
-		mainName: "UI code deployment",
-		count: 0,
-		subNames: ["UI code deployment"],
-	},
 	{
 		mainName: "Release management",
 		count: 0,
@@ -1908,7 +1931,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "Developer automation",
 		count: 0,
-		subNames: ["Developer automation", "Automation", "Automation solutions", "Code automation"],
+		subNames: ["Developer automation", "Automation", "Automation solutions", "Code automation", "Infrastructure automation"],
 	},
 	{ mainName: "visx", count: 0, subNames: ["visx"] },
 	{ mainName: "Sprint Boot", count: 0, subNames: ["Sprint Boot"] },
@@ -2086,7 +2109,27 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "Large Language Models",
 		count: 0,
-		subNames: ["Large Language Models", "Large Language Models (LLMs)", "llm", "llms", "LLM-based developer tools", "llm workflows"],
+		subNames: [
+			"Retrieval-Augmented Generation (RAG)",
+			"Retrieval systems",
+			"LLM-powered applications",
+			"Large Language Models",
+			"Large Language Models (LLMs)",
+			"llm",
+			"llms",
+			"LLM-based developer tools",
+			"llm workflows",
+			"LLM evaluation",
+			"AI model selection",
+			"LLM performance evaluation",
+			"AI cost optimisation",
+			"Responsible AI development",
+			"AI governance",
+			"AI-powered product development",
+			"AI-assisted testing",
+			"AI-assisted debugging",
+			"AI-assisted code reviews",
+		],
 	},
 	{
 		mainName: "Low-level systems",
@@ -2946,9 +2989,9 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		meta: "",
 	},
 	{
-		mainName: "AI-native platforms",
+		mainName: "AI-native",
 		count: 0,
-		subNames: ["AI-native platforms"],
+		subNames: ["AI-native platforms", "AI-native"],
 		meta: "",
 	},
 	{
@@ -3026,7 +3069,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "Platform modernisation",
 		count: 0,
-		subNames: ["Platform modernisation", "System migration"],
+		subNames: ["Platform modernisation", "System migration", "Software modernisation"],
 		meta: "",
 	},
 	{
@@ -3039,6 +3082,54 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		mainName: "Validation software",
 		count: 0,
 		subNames: ["Validation software"],
+		meta: "",
+	},
+	{
+		mainName: "Higher education technology",
+		count: 0,
+		subNames: ["Higher education technology", "Student information systems"],
+		meta: "",
+	},
+	{
+		mainName: "Proof of concept development",
+		count: 0,
+		subNames: ["Proof of concept development", "Technical feasibility assessment", "Software demonstrations", "poc", "POC", "MVP"],
+		meta: "",
+	},
+	{
+		mainName: "project scoping",
+		count: 0,
+		subNames: ["Scoping", "Project scoping", "Technical project scoping", "Effort estimation", "Project budgeting", "Technical proposals", "Technical reporting"],
+		meta: "",
+	},
+	{
+		mainName: "Research and development",
+		count: 0,
+		subNames: ["Research and development"],
+		meta: "",
+	},
+	{
+		mainName: "Manufacturing technology",
+		count: 0,
+		subNames: ["Manufacturing technology", "Advanced manufacturing", "Industrial automation"],
+		meta: "",
+	},
+	{
+		mainName: "MedTech software",
+		count: 0,
+		subNames: ["MedTech software", "Pharmaceutical software"],
+		meta: "",
+	},
+	{
+		mainName: "",
+		count: 0,
+		subNames: [""],
+		meta: "",
+	},
+	{
+		mainName: "",
+		count: 0,
+		subNames: [""],
 		meta: "",
 	},
 	{

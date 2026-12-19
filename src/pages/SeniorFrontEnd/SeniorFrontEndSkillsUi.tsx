@@ -24,9 +24,7 @@ import { getColorByNumber } from "../../helpers/getColorByNumber";
 
 // skills
 import { allFrontEndHardSkills } from "../../consts/allFrontEndHardSkills";
-import seniorFrontEndDb_noFullStack from "../../databases/seniorFrontEndDb_noFullStack";
-
-const TITLE = "Full Stack";
+import fullStackDb from "../../databases/fullStackDb";
 
 const SeniorFrontEndSkills: React.FC = () => {
 	const [showNotTakingJobs, setShowNotTakingJobs] = useState(false);
@@ -41,7 +39,7 @@ const SeniorFrontEndSkills: React.FC = () => {
 		mb: 3,
 	};
 
-	const { finalObj, totalJobEntries, avgYears } = useMemo(() => mainDbIteration(seniorFrontEndDb_noFullStack, allFrontEndHardSkills), []);
+	const { finalObj, totalJobEntries, avgYears } = useMemo(() => mainDbIteration(fullStackDb, allFrontEndHardSkills), []);
 	// console.log('🚀 ~ SeniorFrontEndSkills ~ finalObj:', finalObj);
 
 	const jobInterviewSkillObj = {
