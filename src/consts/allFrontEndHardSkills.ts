@@ -127,6 +127,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 			"Web performance optimization (Core Web Vitals)",
 			"High-performance applications",
 			"Application performance optimisation",
+			"Software Performance",
 		],
 		mySkillLevel: 5,
 	},
@@ -152,6 +153,8 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		mainName: "architecture and scalable",
 		count: 0,
 		subNames: [
+			"Modular Architecture",
+			"Software Scalability",
 			"Performance Engineering",
 			"Resilient Application Design",
 			"Software Design Patterns",
@@ -275,6 +278,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 			"API-driven data flows",
 			"Type-safe API integration",
 			"Designing and consuming HTTP/RESTful APIs",
+			"Web Services",
 		],
 		mySkillLevel: 8,
 	},
@@ -282,6 +286,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		mainName: "ui/ux",
 		count: 0,
 		subNames: [
+			"User Management",
 			"UI/UX design implementation",
 			"UI implementation",
 			"Customer experience optimisation",
@@ -406,6 +411,22 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		mainName: "aws",
 		count: 0,
 		subNames: [
+			"Amazon SNS",
+			"Amazon SQS",
+			"Amazon DynamoDB",
+			"Amazon EventBridge",
+			"Amazon RDS",
+			"Amazon Kinesis",
+			"Amazon ECS",
+			"AWS CodePipeline",
+			"IAM Roles and Policies",
+			"Amazon Web Services",
+			"AWS GenAI",
+			"AWS CloudWatch",
+			"AWS EventBridge",
+			"AWS Step Functions",
+			"AWS Lambda",
+			"AWS IAM",
 			"AWS CloudFormation",
 			"AWS CDK",
 			"Amazon EventBridge",
@@ -682,7 +703,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "docker",
 		count: 0,
-		subNames: ["docker", "Docker-based development environments", "Container orchestration"],
+		subNames: ["docker", "Docker-based development environments", "Container orchestration", "Container-Based Architecture"],
 		mySkillLevel: 5,
 	},
 	{
@@ -874,6 +895,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		mainName: "backend development",
 		count: 0,
 		subNames: [
+			"Application Servers",
 			"Enterprise Integration Patterns",
 			"Server-side development",
 			"backend technologies",
@@ -1013,6 +1035,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 			"Debugging and profiling",
 			"Debugging and troubleshooting",
 			"Application debugging",
+			"Defect Resolution",
 		],
 		mySkillLevel: 9,
 	},
@@ -1048,6 +1071,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		mainName: "Security",
 		count: 0,
 		subNames: [
+			"Permissions Management",
 			"AI Security solutions",
 			"AI security",
 			"Cybersecurity",
@@ -1178,6 +1202,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		count: 0,
 		subNames: ["react functional components", "react functional component"],
 	},
+	// saas main; main saas;
 	{
 		mainName: "SaaS experience",
 		count: 0,
@@ -1191,6 +1216,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 			"SaaS product frontend development",
 			"Enterprise SaaS development",
 			"SaaS platforms",
+			"SaaS Architecture",
 		],
 	},
 	{
@@ -1387,7 +1413,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "nosql databases",
 		count: 0,
-		subNames: ["nosql databases", "NoSQL", "Non-relational databases"],
+		subNames: ["nosql databases", "NoSQL", "Non-relational databases", "Document Databases"],
 	},
 	{
 		mainName: "linux",
@@ -1633,7 +1659,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "api development",
 		count: 0,
-		subNames: ["API debugging", "api development", "API design", "API development understanding", "Context API", "Secure API development"],
+		subNames: ["API debugging", "api development", "API design", "API development understanding", "Context API", "Secure API development", "API Documentation"],
 	},
 	{
 		mainName: "backend api layer experience",
@@ -1947,7 +1973,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		subNames: ["Reactive programming", "reactive coding"],
 	},
 	// java main
-	{ mainName: "Java", count: 0, subNames: ["Java", "Java (J2EE)", "JSP", "JavaServer Pages", "Java 17+"] },
+	{ mainName: "Java", count: 0, subNames: ["Java", "Java (J2EE)", "JSP", "JavaServer Pages", "Java 17+", "Java Concurrency"] },
 	{ mainName: "Cententful", count: 0, subNames: ["Cententful"] },
 	{ mainName: "Contentstack", count: 0, subNames: ["Contentstack"] },
 	{ mainName: "Kentico", count: 0, subNames: ["Kentico"] },
@@ -1962,7 +1988,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "Serverless architectures",
 		count: 0,
-		subNames: ["Serverless architectures", "Serverless computing"],
+		subNames: ["Serverless architectures", "Serverless computing", "Serverless Architecture"],
 	},
 	{
 		mainName: "Developer automation",
@@ -1970,12 +1996,11 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		subNames: ["Developer automation", "Automation", "Automation solutions", "Code automation", "Infrastructure automation"],
 	},
 	{ mainName: "visx", count: 0, subNames: ["visx"] },
-	{ mainName: "Sprint Boot", count: 0, subNames: ["Sprint Boot"] },
 	// spring main; main spring;
 	{
 		mainName: "Spring",
 		count: 0,
-		subNames: ["Spring Batch", "Spring Boot", "Spring", "Spring Framework", "Spring MVC", "Spring Security"],
+		subNames: ["Spring Batch", "Spring Boot", "Spring", "Spring Framework", "Spring MVC", "Spring Security", "Sprint Boot"],
 	},
 	{
 		mainName: "Hibernate",
@@ -1993,7 +2018,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{ mainName: "Jenkins", count: 0, subNames: ["Jenkins"] },
 	{ mainName: "Maven", count: 0, subNames: ["Maven"] },
 	{ mainName: "Gradle", count: 0, subNames: ["Gradle"] },
-	{ mainName: "Unix scripts", count: 0, subNames: ["Unix scripts"] },
+	{ mainName: "Unix", count: 0, subNames: ["Unix scripts", "Unix"] },
 	{ mainName: "Shell scripts", count: 0, subNames: ["Shell scripts"] },
 	{ mainName: "Scripting", count: 0, subNames: ["Scripting"] },
 	{ mainName: "Rest-Assured", count: 0, subNames: ["Rest-Assured"] },
@@ -2124,6 +2149,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 			"Authentication (OAuth2, OIDC)",
 			"Authorization",
 			"OAuth 2.0",
+			"Identity and Access Management",
 		],
 	},
 	{ mainName: "OpenID Connect", count: 0, subNames: ["OpenID Connect"] },
@@ -2191,7 +2217,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		count: 0,
 		subNames: ["Technical specification writing"],
 	},
-	{ mainName: "On-call rotation", count: 0, subNames: ["On-call rotation"] },
+	{ mainName: "On-call rotation", count: 0, subNames: ["On-call rotation", "On-Call Support", "On-call operations"] },
 	{ mainName: "SolidJS", count: 0, subNames: ["SolidJS"] },
 	{
 		mainName: "Acceptance testing",
@@ -2450,6 +2476,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 			"Compliance management",
 			"Compliance domain knowledge",
 			"Regulated software development",
+			"GDPR Compliance",
 		],
 	},
 	{
@@ -2515,7 +2542,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "Technical Debt",
 		count: 0,
-		subNames: ["Identifying and Resolving Technical Debt"],
+		subNames: ["Identifying and Resolving Technical Debt", "Technical Debt Management"],
 	},
 	{
 		mainName: "Product-Focused Engineering",
@@ -2775,12 +2802,6 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		meta: "",
 	},
 	{
-		mainName: "On-call operations",
-		count: 0,
-		subNames: ["On-call operations"],
-		meta: "",
-	},
-	{
 		mainName: "Latency optimisation",
 		count: 0,
 		subNames: ["Latency optimisation", "Low-latency systems"],
@@ -2867,7 +2888,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "Qt",
 		count: 0,
-		subNames: ["Qt"],
+		subNames: ["Qt", "Qt Framework"],
 		meta: "",
 	},
 	{
@@ -2885,13 +2906,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "Windows application development",
 		count: 0,
-		subNames: ["Windows application development"],
-		meta: "",
-	},
-	{
-		mainName: "Windows application development",
-		count: 0,
-		subNames: ["Windows application development"],
+		subNames: ["Windows application development", "Windows"],
 		meta: "",
 	},
 	{
@@ -3065,7 +3080,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "Customer-focused software development",
 		count: 0,
-		subNames: ["Customer-focused software development", "Customer feedback integration", "Consumer-facing applications"],
+		subNames: ["Customer-focused software development", "Customer feedback integration", "Consumer-facing applications", "Customer Management"],
 		meta: "",
 	},
 	{
@@ -3137,7 +3152,16 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "project scoping",
 		count: 0,
-		subNames: ["Scoping", "Project scoping", "Technical project scoping", "Effort estimation", "Project budgeting", "Technical proposals", "Technical reporting"],
+		subNames: [
+			"Scoping",
+			"Project scoping",
+			"Technical project scoping",
+			"Effort estimation",
+			"Project budgeting",
+			"Technical proposals",
+			"Technical reporting",
+			"Task Estimation",
+		],
 		meta: "",
 	},
 	{
@@ -3213,69 +3237,111 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		meta: "",
 	},
 	{
-		mainName: "",
+		mainName: "JBoss",
 		count: 0,
-		subNames: [""],
+		subNames: ["JBoss"],
 		meta: "",
 	},
 	{
-		mainName: "",
+		mainName: "Apache Tomcat",
 		count: 0,
-		subNames: [""],
+		subNames: ["Apache Tomcat"],
 		meta: "",
 	},
 	{
-		mainName: "",
+		mainName: "Build Automation",
 		count: 0,
-		subNames: [""],
+		subNames: ["Build Automation"],
 		meta: "",
 	},
 	{
-		mainName: "",
+		mainName: "Boto",
 		count: 0,
-		subNames: [""],
+		subNames: ["Boto"],
 		meta: "",
 	},
 	{
-		mainName: "",
+		mainName: "Configuration Management",
 		count: 0,
-		subNames: [""],
+		subNames: ["Configuration Management"],
 		meta: "",
 	},
 	{
-		mainName: "",
+		mainName: "Ansible",
 		count: 0,
-		subNames: [""],
+		subNames: ["Ansible"],
 		meta: "",
 	},
 	{
-		mainName: "",
+		mainName: "Chef",
 		count: 0,
-		subNames: [""],
+		subNames: ["Chef"],
 		meta: "",
 	},
 	{
-		mainName: "",
+		mainName: "Puppet",
 		count: 0,
-		subNames: [""],
+		subNames: ["Puppet"],
 		meta: "",
 	},
 	{
-		mainName: "",
+		mainName: "Multi-Tenancy",
 		count: 0,
-		subNames: [""],
+		subNames: ["Multi-Tenancy"],
 		meta: "",
 	},
 	{
-		mainName: "",
+		mainName: "Distributed Tracing",
 		count: 0,
-		subNames: [""],
+		subNames: ["Distributed Tracing"],
 		meta: "",
 	},
 	{
-		mainName: "",
+		mainName: "Fault Tolerance",
 		count: 0,
-		subNames: [""],
+		subNames: ["Fault Tolerance"],
+		meta: "",
+	},
+	{
+		mainName: "Personally Identifiable Information (PII) Handling",
+		count: 0,
+		subNames: ["Personally Identifiable Information (PII) Handling"],
+		meta: "",
+	},
+	{
+		mainName: "Flask",
+		count: 0,
+		subNames: ["Flask"],
+		meta: "",
+	},
+	{
+		mainName: "Geospatial Computing",
+		count: 0,
+		subNames: ["Geospatial Computing"],
+		meta: "",
+	},
+	{
+		mainName: "Geographic Information Systems (GIS)",
+		count: 0,
+		subNames: ["Geographic Information Systems (GIS)"],
+		meta: "",
+	},
+	{
+		mainName: "Air Traffic Management Systems",
+		count: 0,
+		subNames: ["Air Traffic Management Systems"],
+		meta: "",
+	},
+	{
+		mainName: "Licensing and Entitlements",
+		count: 0,
+		subNames: ["Licensing and Entitlements"],
+		meta: "",
+	},
+	{
+		mainName: "Incident Management",
+		count: 0,
+		subNames: ["Incident Management"],
 		meta: "",
 	},
 	{
