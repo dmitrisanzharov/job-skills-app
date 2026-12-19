@@ -170,7 +170,7 @@ const SeniorFrontEndSkills: React.FC = () => {
 			{/* MAIN JSON */}
 			{/* <h3>{JSON.stringify(finalObj.hardSkills, null, 2)}</h3> */}
 
-			<TableContainer component={Paper}>
+			<TableContainer component={Paper} sx={{ mt: 3 }}>
 				<Table>
 					<TableHead>
 						<TableRow>

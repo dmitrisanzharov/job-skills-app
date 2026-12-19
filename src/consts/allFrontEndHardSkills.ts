@@ -1226,6 +1226,9 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 			"Financial markets",
 			"Financial technology",
 			"Regulated financial services",
+			"Trade Finance",
+			"Commercial Banking",
+			"Investment Banking",
 		],
 	},
 
