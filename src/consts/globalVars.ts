@@ -20,3 +20,5 @@ const skillsThatIRemovedWithExplainer: { skillName: string; reason: string }[] =
 ];
 
 export const skillThatIWillNotTake: string[] = skillsThatIRemovedWithExplainer.map((skill) => skill.skillName);
+
+export const NOTES_URL = '/notes'

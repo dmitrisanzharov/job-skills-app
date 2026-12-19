@@ -173,6 +173,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 			"Ownership of features from design to production",
 			"Frontend system design",
 			"Enterprise-grade code development",
+			"Enterprise software development",
 			"Enterprise application development",
 			"design systems",
 			"design system",
@@ -971,6 +972,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		mainName: "Production",
 		count: 0,
 		subNames: [
+			"Production systems",
 			"Production Application Development",
 			"Production ownership",
 			"Production debugging",
@@ -978,6 +980,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 			"Production operations",
 			"Production troubleshooting",
 			"Production deployment",
+			"Production software support",
 		],
 		mySkillLevel: 9,
 	},
@@ -1884,7 +1887,8 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		count: 0,
 		subNames: ["Reactive programming", "reactive coding"],
 	},
-	{ mainName: "Java", count: 0, subNames: ["Java", "Java (J2EE)", "JSP", "JavaServer Pages"] },
+	// java main
+	{ mainName: "Java", count: 0, subNames: ["Java", "Java (J2EE)", "JSP", "JavaServer Pages", "Java 17+"] },
 	{ mainName: "Cententful", count: 0, subNames: ["Cententful"] },
 	{ mainName: "Contentstack", count: 0, subNames: ["Contentstack"] },
 	{ mainName: "Kentico", count: 0, subNames: ["Kentico"] },
@@ -1909,9 +1913,9 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{ mainName: "visx", count: 0, subNames: ["visx"] },
 	{ mainName: "Sprint Boot", count: 0, subNames: ["Sprint Boot"] },
 	{
-		mainName: "Spring Batch",
+		mainName: "Spring",
 		count: 0,
-		subNames: ["Spring Batch", "Spring Boot"],
+		subNames: ["Spring Batch", "Spring Boot", "Spring", "Spring Framework"],
 	},
 	{
 		mainName: "Hibernate",
@@ -2450,7 +2454,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "Kafka",
 		count: 0,
-		subNames: ["Kafka"],
+		subNames: ["Kafka", "Apache Kafka"],
 	},
 	{
 		mainName: "Search Technologies",
@@ -2589,7 +2593,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "Message queues",
 		count: 0,
-		subNames: ["Message queues"],
+		subNames: ["Message queues", "Message Queues (MQ)", "Asynchronous messaging"],
 		meta: "",
 	},
 	{
@@ -2789,12 +2793,6 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		mainName: "Cocoa",
 		count: 0,
 		subNames: ["Cocoa"],
-		meta: "",
-	},
-	{
-		mainName: "Spring Framework",
-		count: 0,
-		subNames: ["Spring Framework"],
 		meta: "",
 	},
 	{
