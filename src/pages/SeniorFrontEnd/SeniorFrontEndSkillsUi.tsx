@@ -27,7 +27,7 @@ import { allFrontEndHardSkills } from "../../consts/allFrontEndHardSkills";
 import seniorFrontEndDb_noFullStack from "../../databases/seniorFrontEndDb_noFullStack";
 
 const SeniorFrontEndSkills: React.FC = () => {
-	const [showNotTakingJobs, setShowNotTakingJobs] = useState(true);
+	const [showNotTakingJobs, setShowNotTakingJobs] = useState(false);
 	const [showGreenSkills, setShowGreenSkills] = useState(true);
 	const [showYellowSkills, setShowYellowSkills] = useState(true);
 	const [skillMinPercentageToFilterLocal, setSkillMinPercentageToFilterLocal] = useState<number>(skillMinPercentageToFilter);
