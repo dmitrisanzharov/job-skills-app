@@ -150,6 +150,8 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		mainName: "architecture",
 		count: 0,
 		subNames: [
+			"Modular application architecture",
+			"architecture",
 			"Architecture reviews",
 			"Scalable distributed systems",
 			"Distributed systems awareness",
@@ -332,6 +334,16 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		subNames: ["html", "html5", "Semantic HTML", "HTML (TSX)"],
 		mySkillLevel: 8,
 	},
+
+	// deployment main
+	{
+		mainName: "deployment",
+		count: 0,
+		subNames: ["Code deployment"],
+		mySkillLevel: 6,
+	},
+
+	// ci/cd main
 	{
 		mainName: "ci/cd",
 		count: 0,
@@ -383,6 +395,15 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		mainName: "aws",
 		count: 0,
 		subNames: [
+			"AWS CloudFormation",
+			"AWS CDK",
+			"Amazon EventBridge",
+			"AWS SQS",
+			"AWS SNS",
+			"AWS CloudWatch",
+			"AWS ElastiCache",
+			"AWS EKS",
+			"Amazon Aurora",
 			"aws",
 			"AWS cloud services",
 			"AWS/cloud technologies",
@@ -444,6 +465,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 			"Agile development practices",
 			"Agile software development",
 			"Agile/Scrum development",
+			"Sprint planning",
 		],
 		mySkillLevel: 9,
 	},
@@ -470,10 +492,13 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		meta: "skip this skill",
 		mySkillLevel: 5,
 	},
+	// cloud main
 	{
 		mainName: "cloud platforms",
 		count: 0,
 		subNames: [
+			"Cloud service integration",
+			"Cloud-based services",
 			"cloud platforms",
 			"Cloud services",
 			"Cloud-native development",
@@ -487,6 +512,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 			"Large-scale cloud-based web applications",
 			"Cloud architecture",
 			"Cloud computing",
+			"Cloud-native architecture",
 		],
 		mySkillLevel: 0,
 	},
@@ -582,6 +608,8 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		mainName: "reusable components",
 		count: 0,
 		subNames: [
+			"Reusable UI patterns",
+			"Modular component architecture",
 			"Complex component architecture",
 			"usability optimization",
 			"internal component library",
@@ -749,6 +777,15 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 			"AI-assisted debugging",
 			"Claude",
 			"AI coding agents",
+			"AI-assisted software development",
+			"AI coding assistants",
+			"AI development tools",
+			"AI-generated code evaluation",
+			"AI-assisted code generation",
+			"AI-assisted code refactoring",
+			"AI-assisted test generation",
+			"AI-assisted debugging",
+			"AI-assisted code exploration",
 		],
 		mySkillLevel: 8,
 	},
@@ -773,16 +810,33 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		meta: "Webpack clone",
 		mySkillLevel: 5,
 	},
+	// database main
+	{
+		// main backend; main back end;
+		mainName: "databases",
+		count: 0,
+		subNames: [
+			"database management",
+			"Database performance optimization",
+			"Database optimization",
+			"backend databases",
+			"Databases",
+			"Database optimisation",
+			"Database schema design",
+			"schema design",
+			"Database design",
+			"Database development",
+		],
+		mySkillLevel: 0,
+	},
 	{
 		// main backend; main back end;
 		mainName: "backend development",
 		count: 0,
 		subNames: [
 			"backend technologies",
-			"backend databases",
 			"Backend development",
 			"Typed backend languages",
-			"Databases",
 			"Backend systems",
 			"Familiarity with backend technologies",
 			"Backend familiarity",
@@ -892,6 +946,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 			"Test strategy design",
 			"Software quality assurance",
 			"Software testing",
+			"QA automation",
 		],
 		mySkillLevel: 7,
 	},
@@ -922,6 +977,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 			"Production support",
 			"Production operations",
 			"Production troubleshooting",
+			"Production deployment",
 		],
 		mySkillLevel: 9,
 	},
@@ -930,11 +986,13 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		mainName: "Security",
 		count: 0,
 		subNames: [
+			"Software security",
 			"Security compliance",
 			"Incident response and cybersecurity best practices",
 			"Access control implementation",
 			"Secure development and hosting practices",
 			"Data protection and privacy principles",
+			"Customer data protection",
 			"GDPR-compliant data management",
 			"Security",
 			"Secure coding practices",
@@ -949,14 +1007,22 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 			"secure headers",
 			"Security considerations",
 			"Security best practices",
-			"JWT",
 			"Application security fundamentals",
 			"Web security best practices (XSS, CSRF, SQL Injection, secure cookies, data encryption)",
 			"OWASP Top 10",
 			"Enterprise SaaS security",
 			"Access control systems",
+			"OWASP security principles",
+			"Application security",
 		],
 		mySkillLevel: 0,
+	},
+	// jwt main; json web token main
+	{
+		mainName: "jwt",
+		count: 0,
+		subNames: ["jwt", "json web token", "JSON Web Tokens (JWT)"],
+		mySkillLevel: 8,
 	},
 	{
 		mainName: "cross-browser compatibility",
@@ -1324,7 +1390,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "reliability best practices",
 		count: 0,
-		subNames: ["reliability best practices", "Reliability engineering", "Application reliability"],
+		subNames: ["reliability best practices", "Reliability engineering", "Application reliability", "System reliability"],
 	},
 	{
 		mainName: "test-driven development",
@@ -1350,11 +1416,18 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "software development life cycle",
 		count: 0,
-		subNames: ["software development life cycle (sdlc)", "software development life cycle", "sdlc", "Web development lifecycle", "Full software development lifecycle"],
+		subNames: [
+			"Software development lifecycle",
+			"software development life cycle (sdlc)",
+			"software development life cycle",
+			"sdlc",
+			"Web development lifecycle",
+			"Full software development lifecycle",
+		],
 	},
 	{ mainName: "c++", count: 0, subNames: ["c++"] },
 	{ mainName: "c#", count: 0, subNames: ["c#"] },
-	{ mainName: ".net", count: 0, subNames: [".net"] },
+	{ mainName: ".net", count: 0, subNames: [".net", ".NET Core"] },
 	{ mainName: "azure devops", count: 0, subNames: ["azure devops"] },
 	{
 		mainName: "backlog management",
@@ -1402,7 +1475,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "maintainable architecture",
 		count: 0,
-		subNames: ["maintainable architecture", "Maintainable system design"],
+		subNames: ["maintainable architecture", "Maintainable system design", "Application maintainability"],
 	},
 	{
 		mainName: "internationalization",
@@ -1488,7 +1561,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "api development",
 		count: 0,
-		subNames: ["api development", "API design", "API development understanding", "Context API"],
+		subNames: ["api development", "API design", "API development understanding", "Context API", "Secure API development"],
 	},
 	{
 		mainName: "backend api layer experience",
@@ -1546,11 +1619,6 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{ mainName: "routing", count: 0, subNames: ["routing"] },
 	{ mainName: "modularization", count: 0, subNames: ["modularization"] },
 	{
-		mainName: "legacy code refactoring",
-		count: 0,
-		subNames: ["legacy code refactoring"],
-	},
-	{
 		mainName: "architectural improvements",
 		count: 0,
 		subNames: ["architectural improvements"],
@@ -1567,7 +1635,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	},
 	{ mainName: "jasmine", count: 0, subNames: ["jasmine"] },
 	{ mainName: "karma", count: 0, subNames: ["karma"] },
-	{ mainName: "refactoring", count: 0, subNames: ["refactoring"] },
+	{ mainName: "refactoring", count: 0, subNames: ["refactoring", "Software refactoring", "legacy code refactoring"] },
 	{
 		mainName: "shadcn ui components",
 		count: 0,
@@ -1634,16 +1702,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{ mainName: "Ant Design", count: 0, subNames: ["Ant Design"] },
 	{ mainName: "MongoDb", count: 0, subNames: ["MongoDb"] },
 	{ mainName: "DynamoDb", count: 0, subNames: ["DynamoDb"] },
-	{
-		mainName: "Database schema design",
-		count: 0,
-		subNames: ["Database schema design", "schema design", "Database design"],
-	},
-	{
-		mainName: "Database performance optimization",
-		count: 0,
-		subNames: ["Database performance optimization", "Database optimization"],
-	},
+
 	{ mainName: "GCP", count: 0, subNames: ["GCP", "Google Cloud Platform (GCP)"] },
 	{ mainName: "Azure", count: 0, subNames: ["Azure", "Microsoft Azure"] },
 	{ mainName: "Containerization", count: 0, subNames: ["Containerization"] },
@@ -1954,7 +2013,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		meta: "part of aws suite",
 	},
 	{ mainName: "ECS", count: 0, subNames: ["ECS"], meta: "part of aws suite" },
-	{ mainName: "PHP", count: 0, subNames: ["PHP"] },
+	{ mainName: "PHP", count: 0, subNames: ["PHP", "PHP 8+"] },
 	{
 		mainName: "Custom WordPress",
 		count: 0,
@@ -2267,7 +2326,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "BDD",
 		count: 0,
-		subNames: ["BDD", "BDD practices"],
+		subNames: ["BDD", "BDD practices", "Behavior-Driven Development (BDD)"],
 	},
 	{
 		mainName: "PyTest",
@@ -2305,6 +2364,7 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 			"Regulated software platforms",
 			"Compliance management",
 			"Compliance domain knowledge",
+			"Regulated software development",
 		],
 	},
 	{
@@ -2894,12 +2954,6 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 		meta: "",
 	},
 	{
-		mainName: "database management",
-		count: 0,
-		subNames: ["database management"],
-		meta: "",
-	},
-	{
 		mainName: "data management",
 		count: 0,
 		subNames: ["data management"],
@@ -2932,61 +2986,61 @@ export const allFrontEndHardSkills: HardAndSoftSkillsArray = [
 	{
 		mainName: "Customer-focused software development",
 		count: 0,
-		subNames: ["Customer-focused software development"],
+		subNames: ["Customer-focused software development", "Customer feedback integration"],
 		meta: "",
 	},
 	{
-		mainName: "",
+		mainName: "Laravel",
 		count: 0,
-		subNames: [""],
+		subNames: ["Laravel", "Laravel Horizon", "Laravel design patterns"],
 		meta: "",
 	},
 	{
-		mainName: "",
+		mainName: "Eloquent ORM",
 		count: 0,
-		subNames: [""],
+		subNames: ["Eloquent ORM"],
 		meta: "",
 	},
 	{
-		mainName: "",
+		mainName: "Webhooks",
 		count: 0,
-		subNames: [""],
+		subNames: ["Webhooks"],
 		meta: "",
 	},
 	{
-		mainName: "",
+		mainName: "Local development tooling",
 		count: 0,
-		subNames: [""],
+		subNames: ["Local development tooling"],
 		meta: "",
 	},
 	{
-		mainName: "",
+		mainName: "OpenTelemetry",
 		count: 0,
-		subNames: [""],
+		subNames: ["OpenTelemetry"],
 		meta: "",
 	},
 	{
-		mainName: "",
+		mainName: "Logging pipelines",
 		count: 0,
-		subNames: [""],
+		subNames: ["Logging pipelines"],
 		meta: "",
 	},
 	{
-		mainName: "",
+		mainName: "Platform modernisation",
 		count: 0,
-		subNames: [""],
+		subNames: ["Platform modernisation", "System migration"],
 		meta: "",
 	},
 	{
-		mainName: "",
+		mainName: "Life sciences software",
 		count: 0,
-		subNames: [""],
+		subNames: ["Life sciences software"],
 		meta: "",
 	},
 	{
-		mainName: "",
+		mainName: "Validation software",
 		count: 0,
-		subNames: [""],
+		subNames: ["Validation software"],
 		meta: "",
 	},
 	{

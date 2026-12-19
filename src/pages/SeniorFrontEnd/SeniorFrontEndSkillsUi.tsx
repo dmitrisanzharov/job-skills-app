@@ -88,7 +88,6 @@ const SeniorFrontEndSkills: React.FC = () => {
 		<Box>
 			<Box sx={{ mb: 3, position: "relative" }}>
 				<Box>
-					<Typography variant="h4">Senior Front End Only</Typography>
 					<Typography sx={{ mb: 2 }}>
 						Total Job Entries: {totalJobEntries} | Hard skills {`>= ${skillMinPercentageToFilterLocal * 100}%`}
 					</Typography>
